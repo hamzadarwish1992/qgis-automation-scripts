@@ -50,7 +50,7 @@
 
 ## 📞 **Start Now**
 **Telegram (fastest):** [@HamzaAliDarwish92](https://t.me/HamzaAliDarwish92)  
-**WhatsApp:** [+963 985 120949](https://wa.me/9639851220949)  
+**WhatsApp:** [+963 985 120949](https://wa.me/963985120949)  
 **Email:** [Hamzadarwish1992@gmail.com](mailto:Hamzadarwish1992@gmail.com)
 
 > **Reply < 2 hrs (UTC+3).** Send task + sample data → get fixed quote in 2 hrs.
